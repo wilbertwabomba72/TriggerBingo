@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TriggerBingo</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #536070;
+      --panel: #ffffff;
+      --line: #d8e4ef;
+      --blue: #146dd9;
+      --gold: #f2b84b;
+      --green: #20a06b;
+      --bg: #f7fbff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background:
+        linear-gradient(180deg, rgba(20, 109, 217, 0.10), transparent 340px),
+        var(--bg);
+    }
+    header, main, footer {
+      width: min(980px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    header {
+      padding: 72px 0 36px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(40px, 7vw, 78px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+    .lead {
+      max-width: 720px;
+      margin: 0;
+      font-size: 21px;
+      color: var(--muted);
+    }
+    .facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 26px 0 0;
+    }
+    .facts span {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-weight: 700;
+      color: #243047;
+    }
+    section {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+    p { margin: 0 0 14px; }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li { margin: 8px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .panel strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--blue);
+    }
+    footer {
+      padding: 32px 0 48px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a { color: var(--blue); }
+    @media (max-width: 720px) {
+      header { padding-top: 48px; }
+      .grid { grid-template-columns: 1fr; }
+      .lead { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TriggerBingo</h1>
+    <p class="lead">A bright offline SpriteKit puzzle shooter where every colorful shot shapes the Bingo board.</p>
+    <div class="facts" aria-label="Game facts">
+      <span>SpriteKit</span>
+      <span>Objective-C</span>
+      <span>iOS 13+</span>
+      <span>Offline Play</span>
+      <span>50 Levels</span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Game Overview</h2>
+      <p>TriggerBingo blends board puzzle planning with playful toy-gun action. Players guide a lock cursor across a 12 by 12 board, place colored blocks, form three-in-a-row Bingo Ready lines, and blast glowing cells to clear connected combos.</p>
+      <p>The goal is clear and fast: fill the energy bar before time expires while managing ammo, next-color previews, growth waves, and board space.</p>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <strong>Board Strategy</strong>
+        Place blocks carefully, create horizontal, vertical, and diagonal ready lines, then choose the right moment to trigger a blast.
+      </div>
+      <div class="panel">
+        <strong>Arcade Feedback</strong>
+        Chain DOUBLE and TRIPLE BINGO clears with vivid SpriteKit effects, toy-themed audio, and fast combo scoring.
+      </div>
+      <div class="panel">
+        <strong>Progression</strong>
+        Play 50 levels across candy, ocean, toy, space, and forest themes with rising color variety and tighter timers.
+      </div>
+      <div class="panel">
+        <strong>Device Support</strong>
+        Built with Objective-C and SpriteKit for iOS 13 and later, with portrait-first layouts for supported iPhone and iPad devices.
+      </div>
+    </section>
+
+    <section>
+      <h2>Developer</h2>
+      <p>Developer account: <a href="mailto:hengbozail@163.com">hengbozail@163.com</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </section>
+  </main>
+
+  <footer>
+    Copyright (c) 2026 hengbozail@163.com. All rights reserved.
+  </footer>
+</body>
+</html>
